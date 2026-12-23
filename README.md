@@ -18,7 +18,7 @@ Official instructions: https://docs.github.com/en/pages/getting-started-with-git
 
 ## Content and interactions
 
-- Seven original certificates and all their image/verification paths are preserved.
+- Twelve certificate cards include the seven original certificates and five additions. All supplied PDF originals are linked from their matching cards; PNG previews support the existing image dialog.
 - The updated CV is served from `layal_aburadi_cv.pdf`.
 - Existing LinkedIn and GitHub URLs are retained.
 - No project repositories, demos, achievements, or email addresses have been invented. The projects section links to the supplied GitHub profile until individual project details are available.
@@ -28,4 +28,4 @@ Official instructions: https://docs.github.com/en/pages/getting-started-with-git
 
 ## Verification
 
-JavaScript syntax checked with `node --check script.js`. Local asset paths, anchor targets, unique IDs, and preservation of all seven certificates were checked. Automated visual/interaction QA on desktop and mobile could not be completed because the browser automation connection was unavailable. External destinations were preserved; their availability was not independently verified.
+JavaScript syntax checked with `node --check script.js`. Local asset paths, anchor targets, unique IDs, and all twelve certificate cards were checked. Automated visual/interaction QA on desktop and mobile could not be completed because the browser automation connection was unavailable. External destinations were preserved; their availability was not independently verified.
